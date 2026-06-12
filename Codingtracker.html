@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coding Practice Tracker - Student Placement & Study Tracker</title>
+</head>
+<body>
+<header>
+<h1>Student Placement & Study Tracker</h1>
+<p>Coding Practice Tracker</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="companies.html">Applied Companies</a></li>
+<li><a href="schedule.html">Interview Schedule</a></li>
+<li><a href="results.html">Results</a></li>
+<li><a href="studyplan.html">Study Plan Tracker</a></li>
+<li><a href="codingtracker.html">Coding Practice Tracker</a></li>
+<li><a href="skills.html">Skills Tracker</a></li>
+<li><a href="mockinterview.html">Mock Interview Tracker</a></li>
+<li><a href="certificates.html">Certificates</a></li>
+<li><a href="profile.html">Profile</a></li>
+</ul>
+</nav>
+
+<main>
+<section>
+<h2>Coding Problems Log</h2>
+<table border="1">
+<thead>
+<tr>
+<th>S.No</th>
+<th>Problem Name</th>
+<th>Platform</th>
+<th>Difficulty</th>
+<th>Status</th>
+<th>Date Solved</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Two Sum</td><td>LeetCode</td><td>Easy</td><td>Solved</td><td>02-01-2026</td></tr>
+<tr><td>2</td><td>Reverse Linked List</td><td>LeetCode</td><td>Easy</td><td>Solved</td><td>03-01-2026</td></tr>
+<tr><td>3</td><td>Valid Parentheses</td><td>LeetCode</td><td>Easy</td><td>Solved</td><td>04-01-2026</td></tr>
+<tr><td>4</td><td>Merge Two Sorted Lists</td><td>LeetCode</td><td>Easy</td><td>Solved</td><td>05-01-2026</td></tr>
+<tr><td>5</td><td>Binary Search</td><td>HackerRank</td><td>Easy</td><td>Solved</td><td>06-01-2026</td></tr>
+<tr><td>6</td><td>Longest Substring Without Repeating Characters</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>10-01-2026</td></tr>
+<tr><td>7</td><td>Container With Most Water</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>12-01-2026</td></tr>
+<tr><td>8</td><td>3Sum</td><td>LeetCode</td><td>Medium</td><td>Attempted</td><td>14-01-2026</td></tr>
+<tr><td>9</td><td>Binary Tree Level Order Traversal</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>16-01-2026</td></tr>
+<tr><td>10</td><td>Validate Binary Search Tree</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>18-01-2026</td></tr>
+<tr><td>11</td><td>Kth Largest Element</td><td>GeeksforGeeks</td><td>Medium</td><td>Solved</td><td>20-01-2026</td></tr>
+<tr><td>12</td><td>Word Break</td><td>LeetCode</td><td>Medium</td><td>Attempted</td><td>22-01-2026</td></tr>
+<tr><td>13</td><td>Course Schedule</td><td>LeetCode</td><td>Medium</td><td>Pending</td><td>-</td></tr>
+<tr><td>14</td><td>Trapping Rain Water</td><td>LeetCode</td><td>Hard</td><td>Pending</td><td>-</td></tr>
+<tr><td>15</td><td>Longest Common Subsequence</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>25-01-2026</td></tr>
+<tr><td>16</td><td>Number of Islands</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>28-01-2026</td></tr>
+<tr><td>17</td><td>Climbing Stairs</td><td>LeetCode</td><td>Easy</td><td>Solved</td><td>30-01-2026</td></tr>
+<tr><td>18</td><td>Merge Intervals</td><td>LeetCode</td><td>Medium</td><td>Solved</td><td>02-02-2026</td></tr>
+<tr><td>19</td><td>Rotate Array</td><td>HackerRank</td><td>Easy</td><td>Solved</td><td>04-02-2026</td></tr>
+<tr><td>20</td><td>Median of Two Sorted Arrays</td><td>LeetCode</td><td>Hard</td><td>Pending</td><td>-</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2>Total Problems Solved Summary</h2>
+<table border="1">
+<thead>
+<tr>
+<th>Difficulty</th>
+<th>Total Solved</th>
+<th>Total Attempted</th>
+<th>Total Pending</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Easy</td><td>60</td><td>2</td><td>3</td></tr>
+<tr><td>Medium</td><td>70</td><td>5</td><td>8</td></tr>
+<tr><td>Hard</td><td>15</td><td>1</td><td>6</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>145</strong></td><td><strong>8</strong></td><td><strong>17</strong></td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2>Add a New Coding Problem</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Problem Details</legend>
+<label for="pname">Problem Name:</label><br>
+<input type="text" id="pname" name="pname" placeholder="Enter problem name"><br><br>
+
+<label for="platform">Platform:</label><br>
+<select id="platform" name="platform">
+<option value="leetcode">LeetCode</option>
+<option value="hackerrank">HackerRank</option>
+<option value="gfg">GeeksforGeeks</option>
+<option value="codechef">CodeChef</option>
+<option value="codeforces">Codeforces</option>
+</select><br><br>
+
+<label for="difficulty">Difficulty:</label><br>
+<select id="difficulty" name="difficulty">
+<option value="easy">Easy</option>
+<option value="medium">Medium</option>
+<option value="hard">Hard</option>
+</select><br><br>
+
+<label for="pstatus">Status:</label><br>
+<select id="pstatus" name="pstatus">
+<option value="solved">Solved</option>
+<option value="attempted">Attempted</option>
+<option value="pending">Pending</option>
+</select><br><br>
+
+<label for="psolved">Date Solved:</label><br>
+<input type="date" id="psolved" name="psolved"><br><br>
+
+<input type="submit" value="Add Problem">
+<input type="reset" value="Clear">
+</fieldset>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Hari Priya G | Student Placement & Study Tracker</p>
+</footer>
+</body>
+</html>

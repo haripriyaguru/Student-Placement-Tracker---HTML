@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Applied Companies - Student Placement & Study Tracker</title>
+</head>
+<body>
+<header>
+<h1>Student Placement & Study Tracker</h1>
+<p>Applied Companies List</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="companies.html">Applied Companies</a></li>
+<li><a href="schedule.html">Interview Schedule</a></li>
+<li><a href="results.html">Results</a></li>
+<li><a href="studyplan.html">Study Plan Tracker</a></li>
+<li><a href="codingtracker.html">Coding Practice Tracker</a></li>
+<li><a href="skills.html">Skills Tracker</a></li>
+<li><a href="mockinterview.html">Mock Interview Tracker</a></li>
+<li><a href="certificates.html">Certificates</a></li>
+<li><a href="profile.html">Profile</a></li>
+</ul>
+</nav>
+
+<main>
+<section>
+<h2>Companies Applied For Placement</h2>
+<table border="1">
+<thead>
+<tr>
+<th>S.No</th>
+<th>Company Name</th>
+<th>Role</th>
+<th>Date Applied</th>
+<th>Status</th>
+<th>Next Round</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>TCS</td><td>Assistant System Engineer</td><td>02-01-2026</td><td>In Progress</td><td>Technical Interview</td></tr>
+<tr><td>2</td><td>Infosys</td><td>Systems Engineer</td><td>05-01-2026</td><td>In Progress</td><td>HR Round</td></tr>
+<tr><td>3</td><td>Wipro</td><td>Project Engineer</td><td>08-01-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>4</td><td>Cognizant</td><td>Programmer Analyst</td><td>10-01-2026</td><td>In Progress</td><td>Aptitude Test</td></tr>
+<tr><td>5</td><td>Accenture</td><td>Associate Software Engineer</td><td>12-01-2026</td><td>Selected</td><td>Offer Released</td></tr>
+<tr><td>6</td><td>Capgemini</td><td>Analyst</td><td>15-01-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>7</td><td>HCL Technologies</td><td>Graduate Engineer Trainee</td><td>18-01-2026</td><td>In Progress</td><td>Technical Interview</td></tr>
+<tr><td>8</td><td>Tech Mahindra</td><td>Software Engineer</td><td>20-01-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>9</td><td>Zoho</td><td>Member Technical Staff</td><td>22-01-2026</td><td>In Progress</td><td>Coding Round</td></tr>
+<tr><td>10</td><td>IBM</td><td>Application Developer</td><td>25-01-2026</td><td>Applied</td><td>Online Assessment</td></tr>
+<tr><td>11</td><td>Amazon</td><td>SDE Intern</td><td>28-01-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>12</td><td>Mphasis</td><td>Software Engineer</td><td>30-01-2026</td><td>Applied</td><td>Online Assessment</td></tr>
+<tr><td>13</td><td>Virtusa</td><td>Associate Engineer</td><td>02-02-2026</td><td>In Progress</td><td>HR Round</td></tr>
+<tr><td>14</td><td>L&T Infotech</td><td>Graduate Engineer Trainee</td><td>05-02-2026</td><td>Applied</td><td>Aptitude Test</td></tr>
+<tr><td>15</td><td>Hexaware</td><td>Software Engineer</td><td>08-02-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>16</td><td>Mindtree</td><td>Software Trainee</td><td>10-02-2026</td><td>In Progress</td><td>Technical Interview</td></tr>
+<tr><td>17</td><td>Zoho Corporation</td><td>QA Engineer</td><td>12-02-2026</td><td>Applied</td><td>Online Assessment</td></tr>
+<tr><td>18</td><td>Sutherland</td><td>Process Associate</td><td>15-02-2026</td><td>Rejected</td><td>-</td></tr>
+<tr><td>19</td><td>Cybage Software</td><td>Trainee Engineer</td><td>18-02-2026</td><td>In Progress</td><td>Coding Round</td></tr>
+<tr><td>20</td><td>Sify Technologies</td><td>Network Engineer Trainee</td><td>20-02-2026</td><td>Applied</td><td>Online Assessment</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2>Add New Company Application</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>New Application Details</legend>
+<label for="cname">Company Name:</label><br>
+<input type="text" id="cname" name="cname" placeholder="Enter company name"><br><br>
+
+<label for="role">Role Applied:</label><br>
+<input type="text" id="role" name="role" placeholder="Enter role"><br><br>
+
+<label for="dateapplied">Date Applied:</label><br>
+<input type="date" id="dateapplied" name="dateapplied"><br><br>
+
+<label for="status">Status:</label><br>
+<select id="status" name="status">
+<option value="applied">Applied</option>
+<option value="inprogress">In Progress</option>
+<option value="selected">Selected</option>
+<option value="rejected">Rejected</option>
+</select><br><br>
+
+<label for="nextround">Next Round:</label><br>
+<input type="text" id="nextround" name="nextround" placeholder="e.g. Technical Interview"><br><br>
+
+<input type="submit" value="Add Company">
+<input type="reset" value="Clear">
+</fieldset>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Hari Priya G | Student Placement & Study Tracker</p>
+</footer>
+</body>
+</html>

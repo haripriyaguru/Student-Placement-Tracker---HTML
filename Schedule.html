@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Interview Schedule - Student Placement & Study Tracker</title>
+</head>
+<body>
+<header>
+<h1>Student Placement & Study Tracker</h1>
+<p>Interview Schedule</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="companies.html">Applied Companies</a></li>
+<li><a href="schedule.html">Interview Schedule</a></li>
+<li><a href="results.html">Results</a></li>
+<li><a href="studyplan.html">Study Plan Tracker</a></li>
+<li><a href="codingtracker.html">Coding Practice Tracker</a></li>
+<li><a href="skills.html">Skills Tracker</a></li>
+<li><a href="mockinterview.html">Mock Interview Tracker</a></li>
+<li><a href="certificates.html">Certificates</a></li>
+<li><a href="profile.html">Profile</a></li>
+</ul>
+</nav>
+
+<main>
+<section>
+<h2>Upcoming and Past Interviews</h2>
+<table border="1">
+<thead>
+<tr>
+<th>Date</th>
+<th>Time</th>
+<th>Company</th>
+<th>Mode</th>
+<th>Location</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>15-06-2026</td><td>10:00 AM</td><td>TCS</td><td>Online</td><td>Zoom Meeting</td><td>Scheduled</td></tr>
+<tr><td>18-06-2026</td><td>02:00 PM</td><td>Infosys</td><td>Online</td><td>Google Meet</td><td>Scheduled</td></tr>
+<tr><td>22-06-2026</td><td>09:30 AM</td><td>Cognizant</td><td>Online</td><td>AMCAT Portal</td><td>Scheduled</td></tr>
+<tr><td>25-06-2026</td><td>11:00 AM</td><td>Zoho</td><td>Offline</td><td>Zoho Campus, Chennai</td><td>Scheduled</td></tr>
+<tr><td>28-06-2026</td><td>03:00 PM</td><td>HCL Technologies</td><td>Online</td><td>Microsoft Teams</td><td>Scheduled</td></tr>
+<tr><td>05-01-2026</td><td>10:00 AM</td><td>Accenture</td><td>Online</td><td>Zoom Meeting</td><td>Completed</td></tr>
+<tr><td>08-01-2026</td><td>11:30 AM</td><td>Wipro</td><td>Online</td><td>Google Meet</td><td>Completed</td></tr>
+<tr><td>12-01-2026</td><td>09:00 AM</td><td>Capgemini</td><td>Offline</td><td>College Campus</td><td>Completed</td></tr>
+<tr><td>20-01-2026</td><td>02:30 PM</td><td>Tech Mahindra</td><td>Online</td><td>Zoom Meeting</td><td>Completed</td></tr>
+<tr><td>28-01-2026</td><td>10:00 AM</td><td>Amazon</td><td>Online</td><td>Amazon Chime</td><td>Completed</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2>Schedule a New Interview</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Interview Details</legend>
+<label for="idate">Date:</label><br>
+<input type="date" id="idate" name="idate"><br><br>
+
+<label for="itime">Time:</label><br>
+<input type="time" id="itime" name="itime"><br><br>
+
+<label for="icompany">Company Name:</label><br>
+<input type="text" id="icompany" name="icompany" placeholder="Enter company name"><br><br>
+
+<label for="imode">Mode:</label><br>
+<select id="imode" name="imode">
+<option value="online">Online</option>
+<option value="offline">Offline</option>
+</select><br><br>
+
+<label for="ilocation">Location / Platform:</label><br>
+<input type="text" id="ilocation" name="ilocation" placeholder="e.g. Zoom, Campus, etc."><br><br>
+
+<label for="istatus">Status:</label><br>
+<select id="istatus" name="istatus">
+<option value="scheduled">Scheduled</option>
+<option value="completed">Completed</option>
+<option value="cancelled">Cancelled</option>
+</select><br><br>
+
+<input type="submit" value="Add Interview">
+<input type="reset" value="Clear">
+</fieldset>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Hari Priya G | Student Placement & Study Tracker</p>
+</footer>
+</body>
+</html>
